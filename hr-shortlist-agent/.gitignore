@@ -1,0 +1,13 @@
+.env
+*.pyc
+__pycache__/
+outputs/*.pdf
+outputs/*.json
+outputs/*.jsonl
+tests/sample_resumes/*.pdf
+.langchain.db
+*.egg-info/
+dist/
+.DS_Store
+.venv/
+venv/

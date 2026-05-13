@@ -1,0 +1,37 @@
+DR. RAJESH KUMAR
+rajesh.kumar@techmail.com | +44 7700 900456 | github.com/rkumar-arch
+
+SUMMARY
+Principal Software Architect with 12 years of experience designing enterprise-scale distributed systems. Deep expertise in Java/JVM ecosystem with growing Python focus over the last 2 years.
+
+EXPERIENCE
+
+Principal Architect | GlobalBank IT | Feb 2020 – Present (5 years)
+- Architected core banking microservices platform serving 15M customers
+- Led migration from monolithic Java EE to Spring Boot microservices (200+ services)
+- Designed event-driven architecture using Apache Kafka processing 10M events/day
+- Introduced Python-based ML pipeline for fraud detection (scikit-learn, FastAPI serving layer)
+- Managed team of 12 engineers; reported directly to CTO
+
+Senior Java Developer | EnterpriseLogic | Jun 2016 – Jan 2020 (3.5 years)
+- Built high-performance trading systems in Java with FIX protocol integration
+- Implemented distributed caching with Hazelcast and Redis
+- Designed PostgreSQL schemas for financial transaction processing
+- Led adoption of Docker and Kubernetes for container orchestration
+
+Java Developer | CodeCraft Solutions | May 2013 – May 2016 (3 years)
+- Developed Spring MVC web applications and REST APIs
+- Built batch processing systems using Spring Batch
+- Worked with Oracle DB and PostgreSQL
+
+EDUCATION
+PhD Computer Science (Distributed Systems) | Imperial College London | 2013
+MSc Computer Science | University of Cambridge | 2010
+BTech Computer Engineering | IIT Bombay | 2008
+
+SKILLS
+Java, Spring Boot, Spring Cloud, Apache Kafka, Kubernetes, Docker, PostgreSQL, Redis, Python (2 years), FastAPI, scikit-learn, AWS, Terraform, Microservices Architecture, System Design, Event Sourcing, CQRS, Hazelcast, CI/CD, Jenkins, Technical Leadership
+
+PUBLICATIONS
+- "Event-Driven Architecture Patterns for Financial Systems" — IEEE 2022
+- "Scalable Microservice Orchestration" — ACM Computing Surveys 2020

@@ -1,0 +1,59 @@
+Senior Python Backend Engineer — FinTech Platform
+
+Company: NovaPay Financial Technologies
+Location: London, UK (Hybrid — 3 days on-site)
+Salary: £80,000 – £110,000 + equity
+
+About NovaPay:
+NovaPay is a fast-growing B2B payments infrastructure company processing over £500M in transactions monthly. We power embedded finance for 200+ enterprise clients across Europe and the UK.
+
+Role Overview:
+We are looking for a Senior Python Backend Engineer to join our Core Payments team. You will design, build, and maintain the APIs and microservices that sit at the heart of our transaction processing engine. This is a high-ownership, high-impact role.
+
+Required Skills & Technologies:
+- Python 3.10+ (5+ years professional experience)
+- FastAPI or Django REST Framework
+- PostgreSQL (query optimisation, indexing strategies)
+- Docker and Docker Compose
+- AWS (ECS, RDS, S3, SQS, Lambda)
+- Redis (caching, pub/sub)
+- Celery (distributed task queues)
+- REST API design and OpenAPI/Swagger documentation
+- Git, GitHub Actions, CI/CD pipelines
+- Writing unit and integration tests (pytest)
+
+Preferred Skills:
+- Kubernetes (EKS)
+- Terraform or Pulumi (infrastructure as code)
+- Apache Kafka or AWS Kinesis
+- PCI DSS compliance awareness
+- Familiarity with ISO 20022 payment messaging
+
+Responsibilities:
+- Design and implement high-throughput REST APIs for payment initiation, status tracking, and reconciliation
+- Optimise PostgreSQL queries and schema design for financial data at scale
+- Build Celery workers for async transaction processing and retry logic
+- Collaborate with the Security team to ensure PCI DSS compliance in all data flows
+- Write comprehensive unit, integration, and contract tests
+- Participate in on-call rotation (1 week per quarter)
+- Mentor junior engineers through code reviews and pair programming
+- Contribute to architectural decisions in weekly design sessions
+
+Education:
+Minimum BSc in Computer Science, Software Engineering, or a closely related field. MSc or equivalent experience preferred.
+
+Nice to Have:
+- Open-source contributions (especially to Python ecosystem projects)
+- Experience with financial data regulations (GDPR, PSD2)
+- Published technical blog or conference talks
+- Previous experience at a FinTech or payments company
+- Side projects demonstrating Python architecture skills
+
+Interview Process:
+1. 30-min recruiter screen
+2. 90-min technical interview (live coding + system design)
+3. Take-home assignment (4 hours, paid)
+4. Final culture + leadership interview
+
+Apply by: 30 June 2026
+Contact: careers@novapay.io

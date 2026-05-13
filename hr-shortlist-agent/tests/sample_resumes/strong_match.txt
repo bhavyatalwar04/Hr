@@ -1,0 +1,37 @@
+PRIYA SHARMA
+priya.sharma@email.com | +44 7700 900123 | github.com/priyasharma-dev | linkedin.com/in/priyasharma
+
+SUMMARY
+Senior Python Backend Engineer with 6 years of experience building high-throughput APIs and distributed systems for FinTech and e-commerce platforms. Expert in FastAPI, PostgreSQL, and AWS. Passionate about clean architecture and performance optimisation.
+
+EXPERIENCE
+
+Senior Backend Engineer | PayStream Technologies | Jan 2022 – Present (3.5 years)
+- Architected and built FastAPI microservices processing 2M+ daily transactions with 99.99% uptime
+- Designed PostgreSQL schemas with advanced indexing strategies, reducing query latency by 65%
+- Built Celery-based async task pipeline for payment retry logic and reconciliation
+- Deployed services on AWS ECS with Terraform IaC; used SQS and Redis for inter-service messaging
+- Led PCI DSS compliance audit for the Core Payments API, achieving Level 1 certification
+- Mentored 3 junior engineers; established team code review and testing standards
+
+Python Backend Engineer | ShopHub Ltd | Jun 2019 – Dec 2021 (2.5 years)
+- Built Django REST Framework APIs for inventory and order management systems
+- Integrated with AWS S3, Lambda, and RDS (PostgreSQL) for media processing pipelines
+- Wrote pytest-based test suites achieving 85%+ code coverage
+- Implemented GitHub Actions CI/CD pipelines
+
+EDUCATION
+MSc Computer Science | University of Edinburgh | 2019 | Distinction
+BSc Computer Science | University of Bristol | 2017 | First Class Honours
+
+SKILLS
+Python 3.10+, FastAPI, Django REST Framework, PostgreSQL, Redis, Celery, Docker, Docker Compose, AWS (ECS, RDS, S3, SQS, Lambda), Kubernetes (EKS), Terraform, Apache Kafka, pytest, GitHub Actions, OpenAPI/Swagger, PCI DSS, REST API design
+
+PORTFOLIO & PROJECTS
+- github.com/priyasharma-dev/fastapi-payments-kit — Open-source FastAPI payment boilerplate (340 GitHub stars)
+- github.com/priyasharma-dev/pgoptimiser — PostgreSQL query analysis CLI tool
+- Tech blog: priyasharma.dev/blog — 12 articles on Python architecture and distributed systems
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect – Associate (2023)
+- AWS Certified Developer – Associate (2022)

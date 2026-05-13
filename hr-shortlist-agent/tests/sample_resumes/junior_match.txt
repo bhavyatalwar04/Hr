@@ -1,0 +1,35 @@
+ALEX CHEN
+alex.chen@protonmail.com | github.com/alexchen-dev | alexchen.dev
+
+SUMMARY
+Ambitious self-taught Python developer with 1 year of professional experience and a strong project portfolio. Passionate about backend development, API design, and cloud infrastructure.
+
+EXPERIENCE
+
+Junior Python Developer | StartupLab (YC W24) | Jan 2025 – Present (1 year)
+- Built FastAPI microservices for a B2B SaaS invoicing platform
+- Implemented PostgreSQL database with Alembic migrations and optimised queries
+- Set up Docker Compose dev environments and AWS ECS deployments
+- Wrote pytest test suites with 90%+ coverage; configured GitHub Actions CI/CD
+- Integrated Redis caching layer reducing API response times by 40%
+- Used Celery for async PDF invoice generation and email dispatch
+- Implemented OpenAPI/Swagger documentation for all endpoints
+
+EDUCATION
+Self-taught — Completed online courses:
+- CS50 (Harvard, 2023)
+- Full Stack Python Developer Bootcamp (Udemy, 2024)
+- AWS Cloud Practitioner Certification (2024)
+
+SKILLS
+Python 3.11, FastAPI, Django, PostgreSQL, Redis, Celery, Docker, Docker Compose, AWS (ECS, RDS, S3, SQS, Lambda), Git, GitHub Actions, pytest, REST API design, OpenAPI/Swagger, SQLAlchemy, Alembic, Linux
+
+PORTFOLIO
+- github.com/alexchen-dev/paystream-api — Full payments API with FastAPI, PostgreSQL, Celery (520 stars)
+- github.com/alexchen-dev/docker-deploy-kit — Opinionated Docker + ECS deployment template
+- github.com/alexchen-dev/redis-cache-patterns — Library of Redis caching patterns for Python APIs
+- alexchen.dev — Personal blog with 20+ technical articles on Python backend patterns
+
+HACKATHONS & AWARDS
+- 1st Place, FinTech Hackathon London 2024 — Built real-time payment status tracker
+- Contributor to FastAPI (3 merged PRs to core framework)

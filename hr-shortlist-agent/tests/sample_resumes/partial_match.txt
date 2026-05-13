@@ -1,0 +1,24 @@
+JAMES O'BRIEN
+james.obrien@gmail.com | github.com/jamesobrien
+
+EXPERIENCE
+
+Python Developer | RetailSoft Ltd | Mar 2022 – Present (3 years)
+- Built Flask REST APIs for a product catalogue and order management platform
+- Used PostgreSQL for data storage; wrote raw SQL queries and SQLAlchemy ORM models
+- Deployed apps on Heroku and basic AWS EC2 instances
+- Wrote some unit tests with unittest
+
+Junior Python Developer | WebAgency Co | Jan 2021 – Feb 2022 (1 year)
+- Built internal tools using Flask and SQLite
+- Basic HTML/CSS frontend work alongside Python scripts
+
+EDUCATION
+BSc Computer Science | University of Manchester | 2020 | 2:1
+
+SKILLS
+Python, Flask, PostgreSQL, SQLAlchemy, HTML, CSS, JavaScript, Git, Linux, unittest, Heroku, AWS EC2 (basic)
+
+PROJECTS
+- github.com/jamesobrien/flask-todo — Simple Flask CRUD app
+- Built a personal budget tracker with Flask and SQLite
